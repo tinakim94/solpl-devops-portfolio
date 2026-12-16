@@ -161,7 +161,7 @@ See [`docs/security-notes.md`](docs/security-notes.md).
 
 ## Portfolio
 
-- Notion Portfolio: https://app.notion.com/p/NamHyoung-Kim-Portfolio-3252206402f980c2a03cfd39486b0751?source=copy_link
+- Notion Portfolio: https://app.notion.com/p/SolPl-GitHub-Actions-CI-CD-CloudWatch-Monitoring-34a2206402f980c69c6cd365e3365fce)
 - LinkedIn: https://www.linkedin.com/in/namhyoung-kim-1223a0368/
 
 ## Note
